@@ -1,0 +1,312 @@
+# Diccionario de Inazuma
+#
+# Una frase por linea, debajo de su [SECCION]. No importan mayusculas ni tildes.
+# Si dos frases coinciden, gana la mas larga: "no cerrar" le gana a "cerrar".
+# El EA relee este archivo cada 10 minutos.
+#
+# [COMPRA] [VENTA]  abren una operacion si el mensaje nombra un simbolo
+# [CERRAR]          cierra la operacion      [TODO] cierra todas
+# [BE]              lleva el SL a breakeven
+# [SL] [TP]         formas de nombrar el stop y los objetivos
+# [SIMBOLO]         apodos: frase = SIMBOLO (XAUUSD, ORO, GOLD, NAS100, US100, BTCUSD, BTC, DJ30, US30, DAX40, GER40, DAX)
+# [NO_ABRIR]        si aparece, el mensaje no abre nada
+# [IGNORAR]         si aparece, el mensaje no abre, no cierra ni mueve a breakeven
+# [PARCIAL]         cierres parciales: solo avisa
+# [NEUTRO]          frases que confunden y se descartan
+
+[COMPRA]
+compra
+compras
+compro
+comprar
+compramos
+compren
+buy
+buying
+long
+longs
+en largo
+entro en compra
+entrada en compra
+
+[VENTA]
+venta
+ventas
+vendo
+vender
+vendemos
+vendan
+sell
+selling
+short
+shorts
+en corto
+entro en venta
+entrada en venta
+
+[CERRAR]
+cerrar
+cierro
+cierren
+cierre
+cierra
+cerramos
+cerremos
+cerrado
+cerrada
+cerre
+cerrando
+cerrar ya
+cerrar todo ya
+cierro ahora
+close
+closed
+closing
+close now
+salgo
+salir
+salgan
+salimos
+me salgo
+nos salimos
+fuera
+afuera
+liquido
+liquidar
+liquidamos
+corto la operacion
+cortar la operacion
+corto aca
+corto aqui
+cortamos aca
+cortamos aqui
+tomo ganancias
+tomar ganancias
+tomamos ganancias
+tomo profit
+tomen ganancias
+exit
+get out
+
+[TODO]
+todo
+todas
+todos
+all
+ambas
+las dos
+
+[BE]
+be
+b e
+break even
+breakeven
+breakeaven
+brakeven
+breakeven ya
+punto de entrada
+sl a be
+sl en be
+sl a breakeven
+sl en breakeven
+sl a break even
+sl en break even
+sl a la entrada
+sl en la entrada
+sl a entrada
+sl en entrada
+sl al punto de entrada
+stop a be
+stop en be
+stop a breakeven
+stop a la entrada
+stop en la entrada
+stop en entrada
+stop loss a be
+stop loss a breakeven
+stop loss a la entrada
+stop loss en la entrada
+sin riesgo
+riesgo cero
+cero riesgo
+risk free
+aseguro
+aseguren
+aseguramos
+asegurar
+asegurar la operacion
+protejo
+protejan
+protegemos
+proteger
+proteger la operacion
+
+[SL]
+sl
+s l
+stop
+stop loss
+stoploss
+perdida maxima
+
+[TP]
+tp
+tps
+t p
+take profit
+takeprofit
+take profits
+objetivo
+objetivos
+target
+targets
+
+[SIMBOLO]
+oro = ORO
+gold = GOLD
+xau = XAUUSD
+xauusd = XAUUSD
+metal = XAUUSD
+metal amarillo = XAUUSD
+nas = NAS100
+nas100 = NAS100
+nas 100 = NAS100
+nasdaq = NAS100
+nasdaq 100 = NAS100
+us100 = US100
+us 100 = US100
+ustec = NAS100
+nq = NAS100
+btc = BTC
+btcusd = BTCUSD
+bitcoin = BTCUSD
+us30 = US30
+us 30 = US30
+dj30 = DJ30
+dow = DJ30
+dow jones = DJ30
+dax = DAX
+dax40 = DAX40
+dax 40 = DAX40
+ger40 = GER40
+ger 40 = GER40
+de40 = DAX40
+
+[NO_ABRIR]
+no
+limit
+limite
+buy limit
+sell limit
+buy stop
+sell stop
+pendiente
+orden pendiente
+cancelar
+cancelada
+cancelamos
+esperar
+esperamos
+esperen
+espero
+posible
+posibles
+probable
+preparados
+preparense
+preparen
+atentos
+atencion
+resultado
+resultados
+ganancia
+ganancias
+analisis
+alcanzado
+tocado
+
+[IGNORAR]
+no cerrar
+no cierren
+no cierro
+no cierres
+no cerramos
+no cierre
+no cerrar todavia
+no salgan
+no salir
+no salgo
+todavia no
+aun no
+no be
+no pongan be
+no muevan
+no muevan el sl
+no asegurar
+no aseguren
+si
+cuando
+cuando llegue
+if
+when
+antes de cerrar
+listos para cerrar
+cierre de vela
+cierre de la vela
+cierre de mercado
+cierre del mercado
+cierre del dia
+cierre de la semana
+cierre semanal
+cierre diario
+al cierre
+mercado cerrado
+mercado cierra
+cierro la comunidad
+cierro el grupo
+cierro el canal
+cierro el dia
+cierro la semana
+cerramos el dia
+cerramos la semana
+cerramos el mes
+cerramos el ano
+fuera de mercado
+fuera de horario
+sl tocado
+stop tocado
+toco sl
+
+[PARCIAL]
+parcial
+parciales
+cierro parcial
+cierro parciales
+cerrar parcial
+cerrar parciales
+cerramos parcial
+cerramos parciales
+cierro la mitad
+cierro mitad
+cerrar la mitad
+cerramos la mitad
+cierren la mitad
+tomo parciales
+tomar parciales
+tomamos parciales
+partial
+partials
+close half
+close partial
+
+[NEUTRO]
+will be
+to be
+be ready
+be careful
+may be
+can be
+largo plazo
+corto plazo
+stop out
+close to
